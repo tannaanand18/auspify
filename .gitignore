@@ -1,0 +1,18 @@
+# Byte-compiled / cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments & editor config
+.venv/
+venv/
+.vscode/
+.idea/
+
+# Jupyter & OS clutter
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db
+
+# Assignment prompt PDF (keep repo focused on project code & outputs)
+*.pdf

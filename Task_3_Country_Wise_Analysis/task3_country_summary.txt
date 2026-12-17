@@ -1,0 +1,22 @@
+Task 3 - Country-Wise Content Analysis Summary
+------------------------------------------------
+Known countries : 85 (excluded 287 'Unknown' rows)
+Top 5 share     : 66.18%
+Top 10 share    : 78.02%
+
+Top 10 Countries:
+  # 1 United States   | Total: 3240 (38.12%) | Movies: 2395 | TV Shows: 845
+  # 2 India           | Total: 1056 (12.42%) | Movies:  975 | TV Shows:  81
+  # 3 United Kingdom  | Total:  638 ( 7.51%) | Movies:  387 | TV Shows: 251
+  # 4 Pakistan        | Total:  420 ( 4.94%) | Movies:   71 | TV Shows: 349
+  # 5 Canada          | Total:  271 ( 3.19%) | Movies:  187 | TV Shows:  84
+  # 6 Japan           | Total:  259 ( 3.05%) | Movies:   87 | TV Shows: 172
+  # 7 South Korea     | Total:  214 ( 2.52%) | Movies:   49 | TV Shows: 165
+  # 8 France          | Total:  213 ( 2.51%) | Movies:  148 | TV Shows:  65
+  # 9 Spain           | Total:  182 ( 2.14%) | Movies:  129 | TV Shows:  53
+  #10 Mexico          | Total:  138 ( 1.62%) | Movies:   90 | TV Shows:  48
+
+Key Takeaways:
+- US, India, and UK account for 58.0% of known-country titles.
+- India (92.3% Movies) and the US (73.9% Movies) are predominantly film markets.
+- Among the Top 10, Pakistan, Japan, South Korea produce more TV Shows than Movies.

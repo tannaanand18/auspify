@@ -1,0 +1,21 @@
+Task 4 - Release Year Trend Analysis Summary
+----------------------------------------------
+Year span          : 1925 - 2021
+2015-2021 releases : 6,204 (70.6% of catalog)
+Overall peak year  : 2018 (1,144 titles)
+Movie peak year    : 2018 (766 Movies)
+TV Show peak year  : 2020 (436 TV Shows)
+
+2015-2021 Breakdown:
+  2015: Total= 555 ( +58.1%) | Movies=396 | TV Shows=159 (28.6% TV)
+  2016: Total= 901 ( +62.3%) | Movies=658 | TV Shows=243 (27.0% TV)
+  2017: Total=1030 ( +14.3%) | Movies=765 | TV Shows=265 (25.7% TV)
+  2018: Total=1144 ( +11.1%) | Movies=766 | TV Shows=378 (33.0% TV)
+  2019: Total=1029 ( -10.1%) | Movies=632 | TV Shows=397 (38.6% TV)
+  2020: Total= 953 (  -7.4%) | Movies=517 | TV Shows=436 (45.8% TV)
+  2021: Total= 592 ( -37.9%) | Movies=277 | TV Shows=315 (53.2% TV)
+
+Key Observations:
+- Releases surged between 2014 and 2018, with the largest jump in 2016 (+346 titles).
+- Total releases declined after 2018 (pandemic production delays + Dataset.csv ending Sept 2021).
+- TV Shows kept expanding through 2020 and surpassed Movies in 2021 (315 vs 277).

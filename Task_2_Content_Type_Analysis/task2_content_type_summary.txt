@@ -1,0 +1,13 @@
+Task 2 - Content Type Analysis Summary
+----------------------------------------
+Total titles      : 8,786
+Movies            : 6,123 (69.69%)
+TV Shows          : 2,663 (30.31%)
+Movie-to-TV ratio : 2.3 : 1
+Avg movie runtime : 99.6 min (Median: 98.0 min)
+1-season TV shows : 1,790 (67.2% of TV Shows)
+
+Key Findings:
+- Netflix's library is predominantly Movies (~70% vs ~30% TV Shows).
+- Movie lengths cluster around standard feature runtimes (~90-115 minutes).
+- Around two-thirds of TV Shows have only a single season.

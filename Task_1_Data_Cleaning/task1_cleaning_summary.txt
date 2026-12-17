@@ -1,0 +1,9 @@
+Task 1 - Netflix Data Cleaning Summary
+----------------------------------------
+Raw shape          : 8790 rows x 10 cols
+Cleaned shape      : 8786 rows x 13 cols
+Duplicates removed : 4 (matched across content fields excluding show_id)
+Director imputed   : 2588 ('Not Given' -> 'Unknown')
+Country imputed    : 287 ('Not Given' -> 'Unknown')
+Remaining nulls    : 0
+Content types      : {'Movie': 6123, 'TV Show': 2663}
